@@ -28,3 +28,5 @@ alias n='nnn -H -e'
 alias f=fastfetch
 
 export FZF_DEFAULT_COMMAND='find .'
+
+export NNN_PLUG='l:!less "$nnn"'
